@@ -1,0 +1,10 @@
+C:\Users\ratro\OneDrive\Desktop\HelloKitty\HelloKitty\bin\Debug\HelloKitty.exe.config
+C:\Users\ratro\OneDrive\Desktop\HelloKitty\HelloKitty\bin\Debug\HelloKitty.exe
+C:\Users\ratro\OneDrive\Desktop\HelloKitty\HelloKitty\bin\Debug\HelloKitty.pdb
+C:\Users\ratro\OneDrive\Desktop\HelloKitty\HelloKitty\obj\Debug\HelloKitty.csproj.AssemblyReference.cache
+C:\Users\ratro\OneDrive\Desktop\HelloKitty\HelloKitty\obj\Debug\HelloKitty.Form1.resources
+C:\Users\ratro\OneDrive\Desktop\HelloKitty\HelloKitty\obj\Debug\HelloKitty.Properties.Resources.resources
+C:\Users\ratro\OneDrive\Desktop\HelloKitty\HelloKitty\obj\Debug\HelloKitty.csproj.GenerateResource.cache
+C:\Users\ratro\OneDrive\Desktop\HelloKitty\HelloKitty\obj\Debug\HelloKitty.csproj.CoreCompileInputs.cache
+C:\Users\ratro\OneDrive\Desktop\HelloKitty\HelloKitty\obj\Debug\HelloKitty.exe
+C:\Users\ratro\OneDrive\Desktop\HelloKitty\HelloKitty\obj\Debug\HelloKitty.pdb
